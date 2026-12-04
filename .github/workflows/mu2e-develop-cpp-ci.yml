@@ -83,7 +83,7 @@ jobs:
         #!/bin/bash
 
         cd /opt/mu2edaq
-        source /opt/mu2edaq/setup_ots.sh || exit 1
+        source /opt/mu2edaq/setup_ots_rte.sh || exit 1
 
         export REPO=$(echo '${{ github.repository }}' | awk -F '/' '{print $2}')
         export pkgname=\${REPO//_/-}
