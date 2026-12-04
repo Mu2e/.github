@@ -134,7 +134,7 @@ jobs:
         rm -rf build/*/doc
 
         echo "Starting build"
-        spack mpd build -G Ninja -j\$CETPKG_J 2>&1 | tee -a /scratch/Mu2e/build.log
+        spack mpd build -j\$CETPKG_J 2>&1 | tee -a /scratch/Mu2e/build.log
         res=\${PIPESTATUS[0]} # Get result of first command in previous pipe, bash specific
 
         if [ \$res -eq 0 ]; then
